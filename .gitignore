@@ -1,4 +1,22 @@
-node_modules/
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments & environment variables
+venv/
+.venv/
+env/
+.env
+
+# Testing cache
+.pytest_cache/
+
+# Local app secrets & user data
+.secret_key
+users.json
+
+# OS & editor files
 .DS_Store
 Thumbs.db
 *.log
